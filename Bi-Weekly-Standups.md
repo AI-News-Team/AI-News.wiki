@@ -1,0 +1,45 @@
+# Please "stand up" every *Wednesday & Friday*
+
+## `DD.MM.YYYY`
+- _What are you doing?_
+- _What are your obstacles?_
+
+### Markdown <sub><sup>`Copy me!`</sup></sub>
+
+```markdown
+
+## 
+- 
+- 
+- 
+```
+
+## 03.03.2023
+
+### Greg
+
+- Put together base layout of home page and topical pages, added navigation bar
+- Will continue layout design and research
+- No blockers
+
+## 03.03.2023
+
+### Greg
+
+- Working on layout design and looking at options for re-writing articles
+- Will continue layout design and research
+- Couldn't install re-writer
+
+## 01.03.2023
+
+### Greg
+- Have created initial react app using vite (with typescipt)
+- Will research machine learning options for re-writing articles
+- Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
+
+## 10.03.2023
+
+### Aardhyn
+
+- Transferred repository over to new organization.
+- no obstacles
