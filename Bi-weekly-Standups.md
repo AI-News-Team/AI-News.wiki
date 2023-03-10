@@ -1,8 +1,8 @@
 # Please "stand up" every *Wednesday & Friday*
 
-## `DD.MM.YYYY`
-- _What are you doing?_
-- _What are your obstacles?_
+> ### `DD.MM.YYYY`
+> - _What are you doing?_
+> - _What are your obstacles?_
 
 ### Markdown <sub><sup>`Copy me!`</sup></sub>
 
