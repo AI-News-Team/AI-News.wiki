@@ -5,8 +5,8 @@
 ```
 
 
-## Sprint 02
-> `13.03.2023` - `26.03.2023`
+<h2 align=center>Sprint 02</h2>
+<div align=center><code>13.03.2023</code> - <code>26.03.2023</code></div>
 
 ### Planned Tasks
 
@@ -17,8 +17,8 @@
 -
 - 
 
-## Sprint 01
-> `27.02.2023` - `12.03.2023`
+<h2 align=center>Sprint 01</h2>
+<div align=center><code>27.02.2023</code> - <code>12.03.2023</code></div>
 
 ### Planned Tasks
 
