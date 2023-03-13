@@ -16,6 +16,11 @@
 
 ## 10.03.2023
 
+### Aardhyn
+
+- Transferred repository over to new organization.
+- no obstacles
+
 ### Greg
 
 - Put together base layout of home page and topical pages, added navigation bar
@@ -37,9 +42,4 @@
 - Will research machine learning options for re-writing articles
 - Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
 
-## 10.03.2023
 
-### Aardhyn
-
-- Transferred repository over to new organization.
-- no obstacles
