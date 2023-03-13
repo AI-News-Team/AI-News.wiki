@@ -4,8 +4,21 @@
 > `start` - `end`
 ```
 
+
 ## Sprint 01
-> 27.02.2023 - 12.03.2023
+> `13.03.2023` - `26.03.2023`
+
+### Planned Tasks
+
+- `article.summary` && `article.delete` routes complete
+- Organize production deployment with Rob.
+- 
+-
+-
+- 
+
+## Sprint 01
+> `27.02.2023` - `12.03.2023`
 
 ### Planned Tasks
 
