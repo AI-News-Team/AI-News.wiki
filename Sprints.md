@@ -5,7 +5,7 @@
 ```
 
 
-## Sprint 01
+## Sprint 02
 > `13.03.2023` - `26.03.2023`
 
 ### Planned Tasks
