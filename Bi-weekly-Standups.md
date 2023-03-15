@@ -25,7 +25,9 @@
 
 ### Aardhyn
 
-
+- Organizing deployment with Rob <br/> PR Reviews
+- Create `/article.summary` query
+- <sub><sup>No Blockers</sup></sub>
 
 ## 10.03.2023
 
