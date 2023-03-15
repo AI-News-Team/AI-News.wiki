@@ -10,8 +10,8 @@
 
 ### Planned Tasks
 
-- `article.summary` && `article.delete` routes complete
-- Organize production deployment with Rob.
+- [ ] `article.summary` && `article.delete` routes complete
+- [x] Organize production deployment with Rob.
 - 
 -
 -
