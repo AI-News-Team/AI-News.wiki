@@ -17,8 +17,8 @@
 ## 17.03.2023
 
 ### Artem
-Created function that deploys data from BBC to DB. Have to finish scraping other website + create new spiders.
-No obstacles
+* Created function that deploys data from BBC to DB. Have to finish scraping other website + create new spiders.
+* No obstacles
 
 
 ### Greg
