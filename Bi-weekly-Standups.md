@@ -13,6 +13,22 @@
 - 
 - 
 ```
+
+## 17.03.2023
+
+### Artem
+
+
+
+### Greg
+
+
+
+### Aardhyn
+
+- Prepare application for deployment. Secure application by wrapping queries in procedures.
+- No blockers
+
 ## 15.03.2023
 
 ### Artem
@@ -25,7 +41,7 @@
 
 ### Aardhyn
 
-- Organizing deployment with Rob <br/> PR Reviews
+- organized deployment with Rob <br/> PR Reviews
 - Create `/article.summary` query
 - <sub><sup>No Blockers</sup></sub>
 
