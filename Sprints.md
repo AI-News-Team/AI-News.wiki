@@ -12,8 +12,8 @@
 
 - [ ] `article.summary` && `article.delete` routes complete
 - [x] Organize production deployment with Rob.
-- 
--
+- [ ] Finish spiders for **_CNN_** and **_FOX NEWS_**
+- [ ] Make the function to delete/clear the file after sending data to db (Scrapy)
 -
 - 
 
