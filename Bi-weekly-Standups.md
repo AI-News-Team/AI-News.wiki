@@ -1,4 +1,4 @@
-# Please "stand up" every *Wednesday & Friday*
+# Please "stand up" every *Wednesday* & *Friday*
 
 > ### `DD.MM.YYYY`
 > - _What are you doing?_
