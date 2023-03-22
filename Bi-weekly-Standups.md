@@ -20,6 +20,13 @@
 * Worked on extracting data from CNN
 * No obstacles
 
+### Greg
+
+### Aardhyn
+
+- Other classwork and awaiting news of deployment
+- !blockers
+
 ## 17.03.2023
 
 ### Artem
