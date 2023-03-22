@@ -14,6 +14,12 @@
 - 
 ```
 
+## 22.03.2023
+
+### Artem
+* Worked on extracting data from CNN
+* No obstacles
+
 ## 17.03.2023
 
 ### Artem
