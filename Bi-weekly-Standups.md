@@ -14,6 +14,17 @@
 - 
 ```
 
+## 24.03.2023
+
+### 
+
+### 
+
+### Aardhyn
+
+- Route improvements and Peer Programming
+- Still waiting for our Linux box ( so we can get live build and testing database deployed )
+
 ## 22.03.2023
 
 ### Artem
