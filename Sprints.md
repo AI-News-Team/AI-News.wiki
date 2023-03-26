@@ -4,6 +4,18 @@
 > `start` - `end`
 ```
 
+<div align=center>
+
+## Sprint 03
+`27.03.2023` - `09.04.2023`
+
+</div>
+
+### Planned Tasks
+
+- [ ] `article.list` *Sorting* and *Filtration*
+-
+-
 
 <h2 align=center>Sprint 02</h2>
 <div align=center><code>13.03.2023</code> - <code>26.03.2023</code></div>
