@@ -1,18 +1,29 @@
 # Please "stand up" every *Wednesday* & *Friday*
 
-> ### `DD.MM.YYYY`
+> ### `dd.mm.yyyy`
+> #### `name`
 > - _What are you doing?_
 > - _What are your obstacles?_
 
 ### Markdown <sub><sup>`Copy me!`</sup></sub>
 
 ```markdown
-
-## 
-- 
+### 
 - 
 - 
 ```
+
+
+
+## 29.03.2023
+
+###
+
+###
+
+### Aardhyn
+- _Filtration_ and _Sorting_ on `article.list`
+- Blocked by server for deployment
 
 ## 24.03.2023
 
