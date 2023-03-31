@@ -14,6 +14,7 @@
 ### Planned Tasks
 
 - [x] `article.list` *Sorting* and *Filtration*
+- [x] article category mocking
 - [ ] Site footer
 - [ ] Multiple News Sources
 
