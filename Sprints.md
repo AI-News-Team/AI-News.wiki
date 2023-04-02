@@ -17,6 +17,7 @@
 - [x] article category mocking
 - [ ] Site footer
 - [ ] Multiple News Sources
+- [ ] Database backup ( and restoration ) solution.
 
 <h2 align=center>Sprint 02</h2>
 <div align=center><code>13.03.2023</code> - <code>26.03.2023</code></div>
