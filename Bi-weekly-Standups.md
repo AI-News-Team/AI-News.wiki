@@ -13,6 +13,17 @@
 - 
 ```
 
+## 05.04.2023
+
+###
+
+###
+
+### Aardhyn
+
+- PR reviews and Database backup and restoration functionality
+- Server deployment... but there are other things to do.
+
 ## 31.03.2023
 
 ###
