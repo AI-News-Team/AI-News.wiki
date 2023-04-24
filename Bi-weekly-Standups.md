@@ -90,10 +90,10 @@
 ### Artem
 - Working on other spiders
 
-
 ### Greg
 
-
+- Refine headlines section of main page
+- Begin design and creation of individual articles pages
 
 ### Aardhyn
 
