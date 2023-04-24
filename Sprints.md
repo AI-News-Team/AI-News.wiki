@@ -15,9 +15,9 @@
 
 - [x] `article.list` *Sorting* and *Filtration*
 - [x] article category mocking
-- [ ] Site footer
-- [ ] Multiple News Sources
-- [ ] Database backup ( and restoration ) solution.
+- [X] Site footer
+- [X] Multiple News Sources
+- [X] Database backup ( and restoration ) solution.
 
 <h2 align=center>Sprint 02</h2>
 <div align=center><code>13.03.2023</code> - <code>26.03.2023</code></div>
@@ -27,7 +27,7 @@
 - [x] `article.summary` ~~&& `article.delete` routes~~ route complete
 - [x] Organize production deployment with Rob.
 - [ ] Finish spiders for **_CNN_** and **_FOX NEWS_**
-- [ ] Make the function to delete/clear the file after sending data to db (Scrapy)
+- [X] Make the function to delete/clear the file after sending data to db (Scrapy)
 -
 - 
 
