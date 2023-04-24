@@ -13,7 +13,7 @@
 
 ### Planned Tasks
 
-- [] issue #1
+- [ ] Finish spiders for Fox and New York Times news
 
 <div align=center>
 
