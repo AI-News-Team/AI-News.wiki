@@ -18,9 +18,8 @@
 ###
 
 ### Greg
-- Completed sorting of articles
 - Will begin experimenting with article re-writers (have found a face hugger paraphraser we could use)
-- Not sure we can use filtration at this stage within the article displaying pages, will stick to sorting for now
+
 
 ### Aardhyn
 
@@ -32,9 +31,9 @@
 ###
 
 ### Greg
-- Begin article filtration and sorting on article topic pages
-- Completed footer
-- Not sure how to go about adding filtration
+- Completed sorting of articles
+- Will look at options for article re-writers
+- Not sure we can use filtration at this stage within the article displaying pages, will stick to sorting for now
 
 ### Aardhyn
 
@@ -46,9 +45,8 @@
 ###
 
 ### Greg
-- Completed article page layouts
-- Made a start on site footer design and implementation, created re-usable component for search bar
-- Will begin on site footer
+- Completed footer
+- Begin article filtration and sorting on article topic pages
 - No blockers
 
 ### Aardhyn
@@ -61,7 +59,8 @@
 
 ### Greg
 - Added Sidebar to article pages
-- Will refine article pages, formatting images and article type layouts
+- Completed article page layouts
+- Made a start on site footer design and implementation, created re-usable component for search bar
 - No blockers
 
 ### Aardhyn
@@ -92,7 +91,6 @@
 * No obstacles
 
 ### Greg
-
 - Refined headlines section of main page
 - Continue design and creation of individual articles pages
 - Difficulty incorporating topic colours into pages
@@ -108,7 +106,6 @@
 - Working on other spiders
 
 ### Greg
-
 - Refine headlines section of main page
 - Distribute appropriate articles to sections on main page
 - Begin design and creation of individual articles pages
