@@ -46,7 +46,7 @@
 ###
 
 ### Greg
-- Completed article pages basic layouts
+- Completed article page layouts
 - Made a start on site footer design and implementation, created re-usable component for search bar
 - Will begin on site footer
 - No blockers
