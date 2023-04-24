@@ -18,8 +18,9 @@
 ###
 
 ### Greg
-- Will begin experimenting with article re-writers (have found a face hugger paraphraser we could use)
-
+- Experimented with 'parrot' paraphraser from hugging-face.  Got it to re-write a series of sentences, one at a time
+- Will continue to try to get parrot functioning
+- Issues arising with the version of python we have installed.  Could not replicate the paraphraser on a second PC
 
 ### Aardhyn
 
