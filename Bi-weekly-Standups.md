@@ -17,7 +17,7 @@
 
 ###
 
-###
+### Greg
 
 ### Aardhyn
 
@@ -28,7 +28,7 @@
 
 ###
 
-###
+### Greg
 
 ### Aardhyn
 
@@ -39,7 +39,7 @@
 
 ###
 
-###
+### Greg
 
 ### Aardhyn
 - _Filtration_ and _Sorting_ on `article.list`
@@ -49,7 +49,7 @@
 
 ### 
 
-### 
+### Greg
 
 ### Aardhyn
 
@@ -63,7 +63,7 @@
 * No obstacles
 
 ### Greg
-- Add
+- Add headlines sidebar to article pages
 
 ### Aardhyn
 
