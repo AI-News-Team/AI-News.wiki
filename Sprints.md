@@ -15,8 +15,9 @@
 
 - [ ] Finish spiders for Fox and New York Times news
 - [ ] Categories for articles
-- [ ] Semantic Search route
-- [ ] Rewording library research
+- [ ] Semantic Search research and route
+- [ ] Responsiveness
+- [ ] Rewording model research
 
 <div align=center>
 
