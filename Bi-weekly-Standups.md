@@ -63,6 +63,7 @@
 * No obstacles
 
 ### Greg
+- Add
 
 ### Aardhyn
 
@@ -75,10 +76,10 @@
 * Created function that deploys data from BBC to DB. Have to finish scraping other website + create new spiders.
 * No obstacles
 
-
 ### Greg
 
-
+- Continue design and creation of individual articles pages
+- Difficulty incorporating topic colours into pages
 
 ### Aardhyn
 
@@ -93,6 +94,7 @@
 ### Greg
 
 - Refine headlines section of main page
+- Distribute appropriate articles to sections on main page
 - Begin design and creation of individual articles pages
 
 ### Aardhyn
