@@ -17,7 +17,12 @@
 
 ###
 
-###
+### Greg
+- Researched Llama AI, experiment with a parrot alternative: humarin/chatgpt_paraphraser_on_T5_base
+- Will move on to responsive design for the mobile app
+- Blocker:  Llama appears to be available only to qualified requester's with some kind of history in AI.  
+            Humarin/chatgpt_paraphraser_on_T5_base had issues with 'cuda' (not really familiar), so could not run it on my home PC
+
 
 ### Aardhyn
 
@@ -43,7 +48,7 @@
 ###
 
 ### Greg
-- Completed sorting of articles
+- Completed sorting of articles on front end
 - Will look at options for article re-writers
 - Not sure we can use filtration at this stage within the article displaying pages, will stick to sorting for now
 
