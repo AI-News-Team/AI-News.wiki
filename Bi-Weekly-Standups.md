@@ -13,6 +13,17 @@
 - 
 ```
 
+## 27.04.2023
+
+###
+
+###
+
+### Aardhyn
+
+- Semantic searching research and prototype
+- 
+
 ## 05.04.2023
 
 ###
