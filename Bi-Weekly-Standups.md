@@ -13,6 +13,22 @@
 - 
 ```
 
+
+## 3.05.2023
+
+###
+
+### Greg
+- Completed responsive design, experimented successfully with parrot paraphraser
+- Will look at incorporating search into the front end
+- Blockers: Parrot is a bit shit for our needs, will likely need to find an alternative
+
+
+### Aardhyn
+
+### Artem
+
+
 ## 28.04.2023
 
 ###
