@@ -26,6 +26,9 @@
 
 ### Aardhyn
 
+- Peer programming, Finish Semantic searching
+- Awaiting PR Review
+
 ### Artem
 
 
