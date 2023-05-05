@@ -181,3 +181,11 @@
 - Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
 
 
+## 05.05.2023
+
+### Artem
+
+- Finished reviewing two PRs + finished working on _New York Times_ spider
+- Will finish spider for _Fox News_
+
+
