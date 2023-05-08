@@ -6,6 +6,35 @@
 
 <div align=center>
 
+## Sprint `5`
+
+> Scrum Master: Aardhyn Lavender
+
+`08.06.2023` - `22.05.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Impliment [Semantic Search API]() in client.
+- [ ] Categories for scraper - Discuss the categories we want to limit.
+- [ ] Organise deployment.
+- [ ] Quality assurance.
+
+### Known Obstacles
+
+- Deployment might take time
+
+### Definition of Done
+
+- All additions to the front-end must be responsive and accessiable.
+
+### Sprint Review and Retrospective
+
+> Planned for `Thursday 25th 2023`
+
+<div align=center>
+
 ## Sprint 04
 `24.04.2023` - `08.05.2023`
 
@@ -13,11 +42,11 @@
 
 ### Planned Tasks
 
-- [ ] Finish spiders for Fox and New York Times news
+- [x] Finish spiders for Fox and New York Times news
 - [ ] Categories for articles
-- [ ] Semantic Search research and route
-- [ ] Responsiveness
-- [ ] Rewording model research
+- [x] Semantic Search research and route
+- [x] Responsiveness
+- [x] Rewording model research
 
 <div align=center>
 
@@ -43,16 +72,19 @@
 - [x] Organize production deployment with Rob.
 - [ ] Finish spiders for **_CNN_** and **_FOX NEWS_**
 - [X] Make the function to delete/clear the file after sending data to db (Scrapy)
--
-- 
 
-<h2 align=center>Sprint 01</h2>
-<div align=center><code>27.02.2023</code> - <code>12.03.2023</code></div>
+<h2 align=center>
+
+## Sprint 01
+
+`27.02.2023` - `12.03.2023`
+
+</div>
 
 ### Planned Tasks
 
-- Research and Development: Database and back-end ( framework and language ) 
-- Research and Development: Front-end application ( `React` and `Vite`, `JavaScript` ( `Typescript`? ) )
-- Research and Development: Web scraper ( `Scrapy` ) [link](https://scrapy.org/)
-- Research and Development: Machine learning ( `Hugging Face` ) [link](https://huggingface.co/)
-- Initial Layout design: Begin designing and implementing a front end desktop layout
+- [x] Research and Development: Database and back-end ( framework and language ) 
+- [x] Research and Development: Front-end application ( `React` and `Vite`, `JavaScript` ( `Typescript`? ) )
+- [x] Research and Development: Web scraper ( `Scrapy` ) [link](https://scrapy.org/)
+- [x] Research and Development: Machine learning ( `Hugging Face` ) [link](https://huggingface.co/)
+- [x] Initial Layout design: Begin designing and implementing a front end desktop layout
