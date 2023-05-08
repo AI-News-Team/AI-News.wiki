@@ -6,7 +6,7 @@
 
 <div align=center>
 
-## Sprint `5`
+## Sprint 05
 
 > Scrum Master: Aardhyn Lavender
 
