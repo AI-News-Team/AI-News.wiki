@@ -20,7 +20,8 @@
 - [ ] Real categories from scraper - Discuss the categories we want to limit.
 - [ ] Organise deployment.
 - [ ] Quality assurance.
-- [ ] Rewriting research and prototype ( possible basic implimentation )
+- [x} Server housekeeping (`/server/route/article.ts` is getting a little large)
+- [ ] Rewriting research and prototype (possible basic implimentation)
 
 ### Known Obstacles
 
