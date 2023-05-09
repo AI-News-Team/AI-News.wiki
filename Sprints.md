@@ -18,10 +18,11 @@
 
 - [ ] Impliment [Semantic Search API](https://documenter.getpostman.com/view/18456662/2s93CUGVNW#4ffda3e1-16d7-4019-8af4-3274898806dc) in client.
 - [ ] Real categories from scraper - Discuss the categories we want to limit.
-- [ ] Organise deployment.
+- [ ] ~~Organise deployment.~~ 
+- [ ] *Deployment preparations.*
 - [ ] Quality assurance.
 - [x] Server housekeeping (`/server/route/article.ts` is getting a little large)
-- [ ] Rewriting research and prototype (possible basic implimentation)
+- [ ] Rewriting research and prototype (possible basic implementation)
 
 ### Known Obstacles
 
