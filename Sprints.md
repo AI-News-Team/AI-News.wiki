@@ -77,7 +77,7 @@
 - [ ] Finish spiders for **_CNN_** and **_FOX NEWS_**
 - [X] Make the function to delete/clear the file after sending data to db (Scrapy)
 
-<h2 align=center>
+<div align=center>
 
 ## Sprint 01
 
