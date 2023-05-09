@@ -26,7 +26,8 @@
 
 ### Known Obstacles
 
-- Deployment might take time
+- ~~Deployment might take time~~
+- Deployment will not be possible this sprint
 
 ### Definition of Done
 
