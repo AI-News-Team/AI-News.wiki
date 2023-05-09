@@ -1,9 +1,3 @@
-```
-## Sprint `number`
-
-> `start` - `end`
-```
-
 <div align=center>
 
 ## Sprint 05
