@@ -195,3 +195,11 @@
 - Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
 
 
+## 11.05.2023
+
+### Artem
+- Finished doing categories for some of the spiders.
+- Going to carry on doing categories for the rest of the spiders.
+- No obstacles so far
+
+
