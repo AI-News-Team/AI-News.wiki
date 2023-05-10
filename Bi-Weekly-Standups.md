@@ -5,13 +5,26 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
-### Markdown <sub><sup>`Copy me!`</sup></sub>
+## ~~19.05.2023~~
 
-```markdown
-### 
-- 
-- 
-```
+## ~~17.05.2023~~
+
+## 10.05.2023
+
+###
+
+### Artem
+
+- Finished doing categories for some of the spiders.
+- Going to carry on doing categories for the rest of the spiders.
+- No obstacles so far
+
+### Aardhyn
+
+- Follow up with Rob; Project housekeeping
+- Project deployment preparations ( Docker compose )
+- My branch needs reviews
+
 ## 05.05.2023
 
 ###
@@ -193,13 +206,5 @@
 - Have created initial react app using vite (with typescipt)
 - Will research machine learning options for re-writing articles
 - Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
-
-
-## 11.05.2023
-
-### Artem
-- Finished doing categories for some of the spiders.
-- Going to carry on doing categories for the rest of the spiders.
-- No obstacles so far
 
 
