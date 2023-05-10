@@ -1,5 +1,7 @@
 # Please "stand up" every *Wednesday* & *Friday*
 
+> Updates are ordered `newest` to `oldest`
+
 > ### `dd.mm.yyyy`
 > #### `name`
 > - _What are you doing?_
