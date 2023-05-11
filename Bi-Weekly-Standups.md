@@ -11,6 +11,18 @@
 
 ## ~~17.05.2023~~
 
+## 12.05.2023
+
+###
+
+###
+
+### Aardhyn
+
+- Final adjustments to housekeeping branch
+- continue with project deployment preparations ( Docker compose )
+- Awaiting last PR review
+
 ## 10.05.2023
 
 ###
