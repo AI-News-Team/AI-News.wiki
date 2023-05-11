@@ -10,7 +10,7 @@
 
 ### Planed Tasks
 
-- [ ] Impliment [Semantic Search API](https://documenter.getpostman.com/view/18456662/2s93CUGVNW#4ffda3e1-16d7-4019-8af4-3274898806dc) in client.
+- [x] Impliment [Semantic Search API](https://documenter.getpostman.com/view/18456662/2s93CUGVNW#4ffda3e1-16d7-4019-8af4-3274898806dc) in client.
 - [ ] Real categories from scraper - Discuss the categories we want to limit.
 - [ ] ~~Organise deployment.~~ 
 - [ ] *Deployment preparations.*
