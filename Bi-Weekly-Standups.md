@@ -13,7 +13,11 @@
 
 ## 12.05.2023
 
-###
+### Artem
+
+- Reviewed two PRs. Was working on different assignment
+- Going to finish making categories for other spiders
+- No obstacles
 
 ###
 
