@@ -19,8 +19,6 @@
 - Going to finish making categories for other spiders
 - No obstacles
 
-###
-
 ### Aardhyn
 
 - Final adjustments to housekeeping branch
