@@ -25,9 +25,12 @@
 - continue with project deployment preparations ( Docker compose )
 - Awaiting last PR review
 
-## 10.05.2023
+### Greg
+- Completed search results page
+- Will try to add the article re-writer into scraper pipelines
+- Blockers: None
 
-###
+## 10.05.2023
 
 ### Artem
 
@@ -40,6 +43,11 @@
 - Follow up with Rob; Project housekeeping
 - Project deployment preparations ( Docker compose )
 - My branch needs reviews
+
+### Greg
+- Found a good re-writer that appears to work on a sentence by sentence basis, started search results page
+- Will continue Search results page
+- Blockers: None
 
 ## 05.05.2023
 
@@ -56,6 +64,11 @@
 - Other class work
 - Deployment Followup
 -
+
+### Greg
+- Researching alternative re-writers
+- Will Begin a search results page
+- Blockers: None
 
 ## 3.05.2023
 
