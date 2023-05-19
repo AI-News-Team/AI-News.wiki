@@ -9,7 +9,13 @@
 
 ## ~~19.05.2023~~
 
-## ~~17.05.2023~~
+## 17.05.2023
+
+### Artem
+
+- Finished doing categories for the spiders. Made a PR. 
+- Going to add categories that we use for the articles to my spiders. Going to start working on paraphrasing 
+- No obstacles yet
 
 ## 12.05.2023
 
