@@ -10,9 +10,9 @@
 
 ### Planed Tasks
 
-- [x] Impliment [Semantic Search API](https://documenter.getpostman.com/view/18456662/2s93CUGVNW#4ffda3e1-16d7-4019-8af4-3274898806dc) in client.
+- [x] Implement [Semantic Search API](https://documenter.getpostman.com/view/18456662/2s93CUGVNW#4ffda3e1-16d7-4019-8af4-3274898806dc) in client.
 - [x] Real categories from scraper - Discuss the categories we want to limit.
-- [ ] ~~Organise deployment.~~ 
+- [ ] ~~Organize deployment.~~ 
 - [x] *Deployment preparations.*
 - [ ] ~~Quality assurance.~~
 - [x] Server housekeeping (`/server/route/article.ts` is getting a little large)
@@ -25,7 +25,7 @@
 
 ### Definition of Done
 
-- All additions to the front-end must be responsive and accessiable.
+- All additions to the front-end must be responsive and accessible.
 
 ### Sprint Review and Retrospective
 
