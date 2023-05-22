@@ -32,7 +32,7 @@
 
 > ~~Planned for `Thursday 18th 2023`~~ <br/>
 > ~~Planned for `Monday 22th 2023`~~ <br/>
-> Postponed to Thursday 25th
+> Postponed to `Thursday 25th 2023`
 
 <div align=center>
 
