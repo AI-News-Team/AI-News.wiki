@@ -1,7 +1,7 @@
 > Docker my love, coding's sweet embrace,<br/>
 > Containers soar, with rhythmic grace.<br/>
 > Efficiency it brings, in vibrant flight,<br/>
-> Deployment simplified, tech's delight."<br/>
+> Deployment is simplified, tech's delight!<br/>
 > **GPT3.5**
 
 ## Managing Storage
