@@ -16,12 +16,13 @@
 - [x] *Deployment preparations.*
 - [ ] ~~Quality assurance.~~
 - [x] Server housekeeping (`/server/route/article.ts` is getting a little large)
-- [ ] Rewriting research and prototype (possible basic implementation)
+- [x] Rewriting research and prototype (possible basic implementation)
 
 ### Known Obstacles
 
 - ~~Deployment might take time~~
 - Deployment will not be possible this sprint
+- We're real busy with other assignments at the moment
 
 ### Definition of Done
 
@@ -30,7 +31,8 @@
 ### Sprint Review and Retrospective
 
 > ~~Planned for `Thursday 18th 2023`~~ <br/>
-> Planned for `Monday 22th 2023`
+> ~~Planned for `Monday 22th 2023`~~ <br/>
+> Postponed to Thursday 25th
 
 <div align=center>
 
