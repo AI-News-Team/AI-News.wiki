@@ -1,6 +1,3 @@
-
-# 🐋 Docker
-
 > Docker, coding's sweet embrace,<br/>
 > Containers soar, with rhythmic grace.<br/>
 > Efficiency it brings, in vibrant flight,<br/>
