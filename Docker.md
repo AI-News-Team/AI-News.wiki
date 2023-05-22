@@ -15,4 +15,4 @@ This inhouse extension for Docker Desktop lets you delete unused objects and bu
 
 It can be quite scary to see how much space is eaten up after rebuilding the project a few times, 😉. 
 
-> Note: Because docker caches each layer (command in a Dockerfile) to speed up subsequent builds, deleting the build cache will lengthen the subsequent build of any image.
+> Note: Because docker caches each layer (command in a Dockerfile) to speed up subsequent builds, deleting the build cache will lengthen the *next* build of any image.
