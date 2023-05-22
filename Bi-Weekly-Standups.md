@@ -7,7 +7,13 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
-## ~~19.05.2023~~
+## 19.05.2023
+
+### Aardhyn
+
+- finishing up containerising process
+- final touches
+- Other classwork
 
 ## 17.05.2023
 
@@ -16,6 +22,12 @@
 - Finished doing categories for the spiders. Made a PR. 
 - Going to add categories that we use for the articles to my spiders. Going to start working on paraphrasing 
 - No obstacles yet
+
+### Aardhyn
+
+- Containerising application
+- ...
+- No Blockers
 
 ## 12.05.2023
 
