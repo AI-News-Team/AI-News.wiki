@@ -1,4 +1,4 @@
-> Docker, coding's sweet embrace,<br/>
+> Docker my love, coding's sweet embrace,<br/>
 > Containers soar, with rhythmic grace.<br/>
 > Efficiency it brings, in vibrant flight,<br/>
 > Deployment simplified, tech's delight."<br/>
