@@ -8,6 +8,12 @@ NOTE:
 ```
 
 ---
+DATE: 22.05.23
+NAME: Artem
+NOTE: Thought I am done with categories, NOPE! Turned out some other 
+problems showed up randomly that I had to fix today. It's gonna take 
+me some time to make sure that everything runs smooth. Hopefully this
+scrapy nightmare will finish soon...
 
 DATE: 17.05.23
 NAME: Artem
