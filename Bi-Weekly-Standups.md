@@ -15,6 +15,12 @@
 - Other classwork
 - PR Review
 
+### Artem
+
+- Fixing some new issues about categories
+- Other class work
+- No obstacles yet
+
 ## 19.05.2023
 
 ### Aardhyn
