@@ -7,6 +7,18 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 24.05.2023
+
+- PR for Containerization
+- Other classwork
+- PR Review
+
+### Aardhyn
+
+- finishing up containerising process
+- final touches
+- Other classwork
+
 ## 19.05.2023
 
 ### Aardhyn
