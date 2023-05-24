@@ -6,12 +6,12 @@ DATE: dd.mm.yy
 NAME:
 NOTE:
 ```
+---
 
 DATE: 24.05.23
 NAME: Artem
 NOTE: Still working on the previous issues
 
----
 DATE: 22.05.23
 NAME: Artem
 NOTE: Thought I am done with categories, NOPE! Turned out some other 
