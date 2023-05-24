@@ -9,15 +9,11 @@
 
 ## 24.05.2023
 
-- PR for Containerization
-- Other classwork
-- PR Review
-
 ### Aardhyn
 
-- finishing up containerising process
-- final touches
+- PR for Containerization + Documentation + Peer Programming
 - Other classwork
+- PR Review
 
 ## 19.05.2023
 
