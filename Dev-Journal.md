@@ -7,6 +7,10 @@ NAME:
 NOTE:
 ```
 ---
+DATE: 25.05.23
+NAME: Artem
+NOTE: Pretty close to finishing doing categories. Didn't expect it to be a big thing
+hopefully will finish it asap
 
 DATE: 24.05.23
 NAME: Artem
