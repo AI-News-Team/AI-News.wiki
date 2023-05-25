@@ -23,6 +23,7 @@
 - ~~Deployment might take time~~
 - Deployment will not be possible this sprint
 - We're real busy with other assignments at the moment
+- Categories has been a bit of a rabbit hole
 
 ### Definition of Done
 
@@ -32,7 +33,8 @@
 
 > ~~Planned for `Thursday 18th 2023`~~ <br/>
 > ~~Planned for `Monday 22th 2023`~~ <br/>
-> Postponed to `Thursday 25th 2023`
+> ~~Postponed to `Thursday 25th 2023`~~<br/>
+> Planned for `Monday 29th 2023` (<sup><sub><sub>last time we promise...</sub></sub></sup>)
 
 <div align=center>
 
