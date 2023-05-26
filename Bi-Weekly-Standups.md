@@ -7,6 +7,14 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 26.05.2023
+
+### Aardhyn
+
+- Peer programming and containerization refinements
+- Article categories review; Retrospective and Review planning
+- No 
+
 ## 24.05.2023
 
 ### Aardhyn
