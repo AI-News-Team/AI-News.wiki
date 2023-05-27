@@ -15,6 +15,12 @@
 - Article categories review; Retrospective and Review planning
 - No 
 
+### Artem
+
+- Finished working on categories. Created a PR. 
+- Retrospective and Review planning for next sprint
+- Not anymore
+
 ## 24.05.2023
 
 ### Aardhyn
