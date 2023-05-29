@@ -1,5 +1,44 @@
 <div align=center>
 
+## Sprint 06
+
+> Scrum Master: Artem Kechemaev
+
+`29.05.2023` - `12.06.2023`
+
+</div>
+
+### Planed Tasks
+
+* [ ] Test Compose build on server ( #57 )
+- [ ] Create rewriter module ( #56 )
+- [ ] Live Deployment ( #20 )
+- [ ] Add article re-writer into scraping process ( #51 )
+- [ ] Implement Categories in API ( #59 )
+- [ ] Change field type ( #61 )
+- [ ] client calls `article.list/` ( 404 ) ( #38 )
+
+### Known Obstacles
+
+- Deployment might take time
+- Still real busy with other assignments at the moment due to the end of Semester
+- Categories has been a bit of a rabbit hole
+- Some issues will arise as we go, so we make this sprint plan simple for now
+
+### Definition of Done
+
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
+
+### Sprint Review and Retrospective
+
+> Planned for `Monday 12th of June 2023`
+
+<div align=center>
+
+
+<div align=center>
+
 ## Sprint 05
 
 > Scrum Master: Aardhyn Lavender
