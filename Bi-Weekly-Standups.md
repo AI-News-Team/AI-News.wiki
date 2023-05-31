@@ -21,6 +21,11 @@
 - Reverse proxy (Apache) configuration so client (and API) can be accessible externally. I'll write up some documentation for the deployment process while I'm at it.
 - Not too familiar with Apache... I'll know if its possible by Friday.
 
+### Greg
+- Create individual article route is completed and incorporated into the rewriter module, query selects only new articles to be rewritten
+- Perhaps more testing required with articles formatted from different news sources
+- Blockers: Pegasus is quite slow at paraphrasing, which may lead to issues with large numbers of articles.
+
 ## 26.05.2023
 
 ### Aardhyn
@@ -34,6 +39,11 @@
 - Finished working on categories. Created a PR. 
 - Retrospective and Review planning for next sprint
 - Not anymore
+
+### Greg
+- Completed and compared Paraphrasers, Pegasus seems to be adequate at this stage
+- Need to create a route to send re-written articles one at a time to a second article table
+- Blockers: None
 
 ## 24.05.2023
 
@@ -49,6 +59,11 @@
 - Other class work
 - No obstacles yet
 
+### Greg
+- Continued to write chat gpt paraphraser
+- Will continue to write a chat gpt module to compare
+- Blockers: Pegasus is quite slow at paraphrasing, which may lead to issues with large numbers of articles.
+
 ## 19.05.2023
 
 ### Aardhyn
@@ -56,6 +71,11 @@
 - finishing up containerising process
 - final touches
 - Other classwork
+
+### Greg
+- Completed Pegasus re-writer module
+- Will attempt to write a chat gpt module to compare
+- Blockers: None
 
 ## 17.05.2023
 
@@ -70,6 +90,11 @@
 - Containerising application
 - ...
 - No Blockers
+
+### Greg
+- Creating re-Writer python file
+- Will continue with this
+- Blockers: None
 
 ## 12.05.2023
 
