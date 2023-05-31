@@ -10,7 +10,7 @@
 
 ### Planed Tasks
 
-* [ ] Test Compose build on server ( #57 )
+- [ ] Test Compose build on server ( #57 )
 - [ ] Create rewriter module ( #56 )
 - [ ] Live Deployment ( #20 )
 - [ ] Add article re-writer into scraping process ( #51 )
