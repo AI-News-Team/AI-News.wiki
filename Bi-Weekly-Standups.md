@@ -15,6 +15,12 @@
 - Finish my issues, and help others
 - No 
 
+### Aardhyn 
+
+- *Internally* functional deployment with daily scrapes scheduled. Server resources seem to be adequate for now.
+- Reverse proxy (Apache) configuration so client (and API) can be accessible externally. I'll write up some documentation for the deployment process while I'm at it.
+- Not too familiar with Apache... I'll know if its possible by Friday.
+
 ## 26.05.2023
 
 ### Aardhyn
