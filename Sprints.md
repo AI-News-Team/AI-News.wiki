@@ -34,8 +34,7 @@
 
 > Planned for `Monday 12th of June 2023`
 
-<div align=center>
-
+</div>
 
 <div align=center>
 
