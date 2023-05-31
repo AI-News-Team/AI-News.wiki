@@ -7,6 +7,14 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 31.05.2023
+
+### Artem
+
+- Other assignment work
+- Finish my issues, and help others
+- No 
+
 ## 26.05.2023
 
 ### Aardhyn
