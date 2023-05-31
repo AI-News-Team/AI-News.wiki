@@ -24,7 +24,7 @@
 ### Greg
 - Create individual article route is completed and incorporated into the rewriter module, query selects only new articles to be rewritten
 - Perhaps more testing required with articles formatted from different news sources
-- Blockers: Pegasus is quite slow at paraphrasing, which may lead to issues with large numbers of articles.
+- Blockers: None
 
 ## 26.05.2023
 
