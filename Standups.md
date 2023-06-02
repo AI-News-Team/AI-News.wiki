@@ -19,6 +19,11 @@
 - Implement database backups and restoration and create PR.
 - 
 
+### Artem
+
+- Finished previous issues. Started working on fixing bugs with some of the spiders
+- Finish fixing bugs, and help others 
+- No
 ## 31.05.2023
 
 ### Artem
