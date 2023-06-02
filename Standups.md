@@ -24,6 +24,13 @@
 - Finished previous issues. Started working on fixing bugs with some of the spiders
 - Finish fixing bugs, and help others 
 - No
+
+### Greg
+
+- Completed rewriter module
+- Fixing requests made in code review
+- No blockers
+
 ## 31.05.2023
 
 ### Artem
