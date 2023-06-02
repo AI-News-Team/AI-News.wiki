@@ -7,6 +7,18 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 02.06.2023
+
+###
+
+###
+
+### Aardhyn
+
+- Working deployment of `main` branch on the server with scheduled scrapes.
+- Implement database backups and restoration and create PR.
+- 
+
 ## 31.05.2023
 
 ### Artem
