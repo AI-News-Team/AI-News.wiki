@@ -15,6 +15,12 @@
 - Finish my issues, and help others
 - No 
 
+### Aardhyn
+
+- Couple of tests, mostly other assignments
+- issues with daily scrapes, write up some documentation, make a PR for the minor changes relating to the deployment.
+- 
+
 ## 02.06.2023
 
 ###
