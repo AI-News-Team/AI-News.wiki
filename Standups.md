@@ -7,6 +7,14 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 07.06.2023
+
+### Artem
+
+- Other assignment work
+- Finish my issues, and help others
+- No 
+
 ## 02.06.2023
 
 ###
