@@ -17,8 +17,8 @@
 
 ### Aardhyn
 
-- Couple of tests, mostly other assignments
-- issues with daily scrapes, write up some documentation, make a PR for the minor changes relating to the deployment.
+- Couple of tests, mostly working other projects
+- Fix issues with deployment Cron, write up some documentation, make a PR for the minor changes relating to the deployment.
 - 
 
 ## 02.06.2023
