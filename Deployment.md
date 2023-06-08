@@ -2,7 +2,7 @@
 
 The web application and API are served by a Apache2 instance running on our deployment server. One day, that too will be containerized so our project can be freely transported around.
 
-### proxies
+### Proxies
 
 Our server limits the available ports, so I created a couple of proxies for the client application and API. 
 
@@ -25,6 +25,10 @@ The `ainews` user has some helpful scripts in the root. Cloning the repo, starin
 ## Installed Packages
 
 `Docker`, `Docker compose`, and `GNU Make` should be the minimum, containers will install the rest.
+
+## Screen
+
+rather than open multiple sessions, I run our deployment in its own [`screen`](https://linuxize.com/post/how-to-use-linux-screen/) so you can still do things while the deployment is live.
 
 ## Memory Constraints
 
