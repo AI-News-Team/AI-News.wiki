@@ -1,26 +1,31 @@
 ## Apache2
 
-
+The web application and API are served by a Apache2 instance running on our deployment server. One day, that too will be containerized so our project can be freely transported around.
 
 ### proxies
 
+Our server limits the available ports, so I created a couple of proxies for the client application and API. 
 
+Traffic divierted based on its route using a reverse proxy; `/**/*` to the client, and`/api/**/*` to the API.
 
-## Docker Compose
+```apache
+# proxy `/api` to API
+ProxyPass /api http://localhost:3001
+ProxyPassReverse /api http://localhost:3001
 
-
+# Proxy `/` to client
+ProxyPass / http://localhost:3000/
+ProxyPassReverse / http://localhost:3000/
+```
 
 ## Scripts
 
-
+The `ainews` user has some helpful scripts in the root. Cloning the repo, staring and stopping the local docker and apache2 instances
 
 ## Installed Packages
 
-
+`Docker`, `Docker compose`, and `GNU Make` should be the minimum, containers will install the rest.
 
 ## Memory Constraints
 
-
-
-
-
+Our server has quite low memory, be patient.
