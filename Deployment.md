@@ -26,6 +26,10 @@ The `ainews` user has some helpful scripts in the root. Cloning the repo, starin
 
 `Docker`, `Docker compose`, and `GNU Make` should be the minimum, containers will install the rest.
 
+## Environment
+
+Use the `container.env`, 
+
 ## Screen
 
 rather than open multiple sessions, I run our deployment in its own [`screen`](https://linuxize.com/post/how-to-use-linux-screen/) so you can still do things while the deployment is live.
