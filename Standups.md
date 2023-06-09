@@ -7,6 +7,14 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 09.06.2023
+
+### Artem
+
+- Fixed the bugs with scraping articles' body, created PR
+- Merge my PR, retrospectives & executive summary
+- No 
+
 ## 07.06.2023
 
 ### Artem
