@@ -29,6 +29,13 @@
 - Fix issues with deployment Cron, write up some documentation, make a PR for the minor changes relating to the deployment.
 - 
 
+### Greg
+
+- Fixed requests made in code review
+- Replace fake categories with real categories on front end
+- removing the fake categories, nor completely sure how these work.
+
+
 ## 02.06.2023
 
 ###
