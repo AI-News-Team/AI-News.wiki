@@ -34,6 +34,12 @@ Use the `container.env`,
 
 rather than open multiple sessions, I run our deployment in its own [`screen`](https://linuxize.com/post/how-to-use-linux-screen/) so you can still do things while the deployment is live.
 
+- Get active screens with `screen -ls`
+- Join the running screen session with `screen -r ainews` -- where `ainews` is the user defined name of the screen
+- Or, start a new screen session with `screen -S ainews`
+
+- Join a running screen session with `screen -r ainews`.
+
 ## Memory Constraints
 
 Our server has quite low memory, be patient.
