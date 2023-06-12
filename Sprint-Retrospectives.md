@@ -1,5 +1,34 @@
 <div align=center>
 
+## Sprint 06
+
+> Scrum Master: Artem Kechemaev
+
+`29.05.2023` - `12.06.2023`
+
+</div>
+
+## What went well
+
+- We have done the most important parts for the application.
+- Client is happy about the website.
+- We are on the way to present fully working product.
+- Website is live!
+- More standups appeared in a _Wiki_. Improved our Scrum.
+
+## What didn't go so well
+
+- Some features are not available still on live version of the website.
+- Lacking some of the documentation for new parts of the repo.
+- Would be ideal to merge everything before Monday.
+
+## Improvements for next sprint
+
+- Make PRs ready on Thursday 2nd week of the sprint. 
+- Should pay more attention to PR reviews. 
+
+<div align=center>
+
 ## Sprint 05
 
 > Scrum Master: Aardhyn Lavender
