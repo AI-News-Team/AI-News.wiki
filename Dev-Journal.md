@@ -7,6 +7,11 @@ NAME:
 NOTE:
 ```
 ---
+DATE: 08.06.23
+NAME: Artem
+NOTE: Fixed the bugs related to BBC & CNN spiders where they were not getting some of the text. Glad it's working properly now.
+Also got rid of the fake categories from API because we finally have real categories that have articles related to them
+
 DATE: 25.05.23
 NAME: Artem
 NOTE: Pretty close to finishing doing categories. Didn't expect it to be a big thing
