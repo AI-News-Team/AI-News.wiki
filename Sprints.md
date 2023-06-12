@@ -1,5 +1,38 @@
 <div align=center>
 
+## Sprint 07
+
+> Scrum Master: Greg Seal
+
+`12.06.2023` - `12.06.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Deploy and execute re-writer Module
+- [ ] Fix category issues
+- [ ] Plan presentation of application
+
+### Known Obstacles
+
+- Deployment might take time
+- Still real busy with other assignments at the moment due to the end of Semester
+- Some issues will arise as we go, so we make this sprint plan simple for now
+
+### Definition of Done
+
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
+
+### Sprint Review and Retrospective
+
+> Planned for -------
+
+</div>
+
+<div align=center>
+
 ## Sprint 06
 
 > Scrum Master: Artem Kechemaev
