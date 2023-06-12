@@ -43,12 +43,12 @@
 
 ### Planed Tasks
 
-- [ ] Test Compose build on server ( #57 )
+- [x] Test Compose build on server ( #57 )
 - [ ] Create rewriter module ( #56 )
-- [ ] Live Deployment ( #20 )
-- [ ] Add article re-writer into scraping process ( #51 )
-- [ ] Implement Categories in API ( #59 )
-- [ ] Change field type ( #61 )
+- [x] Live Deployment ( #20 )
+- [x] Add article re-writer into scraping process ( #51 )
+- [x] Implement Categories in API ( #59 )
+- [x] Change field type ( #61 )
 - [ ] client calls `article.list/` ( 404 ) ( #38 )
 
 ### Known Obstacles
