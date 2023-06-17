@@ -7,6 +7,15 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 14.06.2023
+
+### Greg
+
+- Preparing for project presentation
+- Continue to prepare for project presentation
+- No blockers
+
+
 ## 09.06.2023
 
 ### Artem
@@ -14,6 +23,12 @@
 - Fixed the bugs with scraping articles' body, created PR
 - Merge my PR, retrospectives & executive summary
 - No 
+
+### Greg
+
+- Preparing for project presentation
+- Continue to prepare for project presentation
+- No blockers
 
 ## 07.06.2023
 
