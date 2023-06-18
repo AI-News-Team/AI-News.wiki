@@ -20,7 +20,7 @@ ProxyPassReverse / http://localhost:3000/
 
 ## Scripts
 
-The `ainews` user has some helpful scripts in the root. Cloning the repo, staring and stopping the local docker and apache2 instances
+The `ainews` user has some helpful scripts in `~`. Cloning the repo, staring and stopping the local docker and apache2 instances
 
 ## Installed Packages
 
