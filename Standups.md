@@ -7,6 +7,18 @@
 > - _What are you doing?_
 > - _What are your obstacles?_
 
+## 16.06.2023
+
+###
+
+###
+
+### Aardhyn 
+
+- Deploy latest changes
+- Other classwork
+-
+
 ## 14.06.2023
 
 ### Greg
@@ -15,6 +27,13 @@
 - Continue to prepare for project presentation
 - No blockers
 
+###
+
+### Aardhyn
+
+- Other classwork
+- Presentation preparations
+- 
 
 ## 09.06.2023
 
@@ -29,6 +48,12 @@
 - Preparing for project presentation
 - Continue to prepare for project presentation
 - No blockers
+
+### Aardhyn
+
+- Fix scraping issues and crashes
+- Other classwork
+- 
 
 ## 07.06.2023
 
