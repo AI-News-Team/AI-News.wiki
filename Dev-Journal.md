@@ -7,41 +7,57 @@ NAME:
 NOTE:
 ```
 ---
+
+``` shell
 DATE: 08.06.23
 NAME: Artem
 NOTE: Fixed the bugs related to BBC & CNN spiders where they were not getting some of the text. Glad it's working properly now.
-Also got rid of the fake categories from API because we finally have real categories that have articles related to them
-
+I decided to scrape every single element from the article's body except the ones I do not need. It seems like it fits all the
+layouts and I do not have any troubles extracting body anymore. Also got rid of the fake categories from API because we finally 
+have real categories that have articles related to them
+```
+---
+``` shell
 DATE: 25.05.23
 NAME: Artem
 NOTE: Pretty close to finishing doing categories. Didn't expect it to be a big thing
 hopefully will finish it asap
-
+```
+---
+``` shell
 DATE: 24.05.23
 NAME: Artem
 NOTE: Still working on the previous issues
-
+```
+---
+``` shell
 DATE: 22.05.23
 NAME: Artem
 NOTE: Thought I am done with categories, NOPE! Turned out some other 
 problems showed up randomly that I had to fix today. It's gonna take 
 me some time to make sure that everything runs smooth. Hopefully this
 scrapy nightmare will finish soon...
-
+``` 
+---
+``` shell
 DATE: 17.05.23
 NAME: Artem
 NOTE: Finished doing the categories for all the spiders in the project. 
 Glad that it is over. That was a terrible experience to debug 
 any error or google how to fix that. Can't wait to start paraphrasing
-
+``` 
+---
+``` shell
 DATE: 13.05.23
 NAME: Artem
-NOTE: Got every field extracted for BBC spider. Fixed some of the issues. 
-Now it spits a lot of errors that I can't really understand. 
+NOTE: Got every field extracted for BBC spider. Found a way to extract data from the meta tags.
+Fixed some of the issues. Now it spits a lot of errors that I can't really understand. 
 I wish it could be a bit more specific so it would be able to
 debug that easier. The list of the errors do not help at all. 
 I love to use scrapy :)
-
+``` 
+---
+``` shell
 DATE: 07.05.23
 NAME: Artem
 NOTE: Finished polishing New York Times spider and finished doing Fox News spider
@@ -49,7 +65,9 @@ Took me some time to figure out why some of the conditions were not triggered
 in my if statement. Was a bit painful to run spider after every change so
 I could check if it functions as intended.
 Need to sort out categories for BBC and CNN spiders 
-
+```
+---
+``` shell
 DATE: 04.05.23
 NAME: Artem
 NOTE: Aardhyn helped me to fix it. It was easier than I thought.... 
@@ -57,7 +75,9 @@ just a syntax error
 Made a decent progress for the newYorkTimes spider. Reduced the amount of null fields
 from 37 to 20. The rest of the layouts were irrelevant to our website, so we decided
 to leave them as it is.
-
+```
+---
+``` shell
 DATE: 03.05.23
 NAME: Artem
 NOTE: Could not scrape the data for some of the fields in newYorkTimes spider
@@ -68,3 +88,4 @@ Another thing that was literally was driving me crazy was extracting images
 for one layout. I could see the element img in the inspect element but I couldn't 
 get it with xpath and it was returning svg that I couldn't find on the page. Some 
 magic outside of Hogwarts, idk.
+``` 
