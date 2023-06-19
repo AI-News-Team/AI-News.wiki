@@ -27,7 +27,10 @@
 - Continue to prepare for project presentation
 - No blockers
 
-###
+### Artem
+- Other assignments' work
+- Get ready for the presentation 
+- 
 
 ### Aardhyn
 
