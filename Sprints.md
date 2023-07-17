@@ -16,10 +16,12 @@
 - [ ] During scraping, Check if articles already exist before saving to database. 
 
 ### Known Obstacles
-
+- Becoming fully accustomed with how the categories are now incorporated into the front end
 
 
 ### Definition of Done
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
 
 
 
