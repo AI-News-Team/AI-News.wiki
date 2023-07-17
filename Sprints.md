@@ -1,5 +1,36 @@
 <div align=center>
 
+## Sprint 08
+
+> Scrum Master: 
+
+`17.07.2023` - `37.07.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Simplify project setup (.env files etc).
+- [ ] Update front end categories to match existing database categories.
+- [ ] Update postman documentation.
+- [ ] During scraping, Check if articles already exist before saving to database. 
+
+### Known Obstacles
+
+
+
+### Definition of Done
+
+
+
+### Sprint Review and Retrospective
+
+> Planned for 37.07.2023
+
+
+
+<div align=center>
+
 ## Sprint 07
 
 > Scrum Master: Greg Seal
