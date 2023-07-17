@@ -2,7 +2,7 @@
 
 ## Sprint 08
 
-> Scrum Master: 
+> Scrum Master: Greg Seal
 
 `17.07.2023` - `37.07.2023`
 
