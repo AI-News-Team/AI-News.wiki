@@ -4,8 +4,19 @@
 
 > ### `dd.mm.yyyy`
 > #### `name`
-> - _What are you doing?_
+> - _What have been working on?_
+> - _What will you be working on next?_
 > - _What are your obstacles?_
+
+## 19.07.2023
+
+### Greg
+
+- Revisited code base and become accustomed with things again
+- Refactoring navigation and pages to include categories stored in database table
+- No blockers
+
+
 
 ## 16.06.2023
 
