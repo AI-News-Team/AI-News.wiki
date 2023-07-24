@@ -15,7 +15,7 @@
 ### Aardhyn
 
 - PR Reviews; other classwork.
-- PR Reivews
+- PR Reviews.
 - 
 
 ### Greg
@@ -30,8 +30,8 @@
 
 ### Aardhyn
 
-- Simplified build process and wrote documentation
-- create PR
+- Simplified build process and wrote documentation.
+- Create PR.
 - 
 
 ### Greg
