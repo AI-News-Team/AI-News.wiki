@@ -8,7 +8,23 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 21.07.2023
+
+###
+
+###
+
+### Greg
+
+- Completed navigation update to include categories stored in database
+- Update Navigation to incorporate requests from code reviews
+- No blockers
+
 ## 19.07.2023
+
+###
+
+###
 
 ### Greg
 
