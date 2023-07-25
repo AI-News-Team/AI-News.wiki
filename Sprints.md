@@ -10,8 +10,8 @@
 
 ### Planed Tasks
 
-- [ ] Simplify project setup (.env files etc).
-- [ ] Update front end categories to match existing database categories.
+- [x] Simplify project setup (.env files etc).
+- [ x Update front end categories to match existing database categories.
 - [ ] Update postman documentation.
 - [ ] During scraping, Check if articles already exist before saving to database. 
 
