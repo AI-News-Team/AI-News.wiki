@@ -17,7 +17,7 @@
 ### Aardhyn
 
 - Postman documentation.
-- PR reviews.
+- PR reviews and peer programming.
 - 
 
 ## 21.07.2023
