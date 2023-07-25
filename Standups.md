@@ -8,6 +8,18 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 26.07.2023
+
+###
+
+###
+
+### Aardhyn
+
+- Postman Documentation.
+- PR Reviews.
+- 
+
 ## 21.07.2023
 
 ###
