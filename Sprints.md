@@ -13,7 +13,7 @@
 - [x] Simplify project setup (.env files etc).
 - [x] Update front end categories to match existing database categories.
 - [x] Update postman documentation.
-- [ ] During scraping, Check if articles already exist before saving to database. 
+- [x] During scraping, Check if articles already exist before saving to database. 
 
 ### Known Obstacles
 - Becoming fully accustomed with how the categories are now incorporated into the front end
