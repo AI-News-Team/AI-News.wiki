@@ -8,9 +8,23 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
-## 26.07.2023
+## 28.07.2023
+
+### Greg
+- Looked at options for AI image generation
+- Continue to investigate image generators, adjust re-writer to re-write titles / author names.
+- The PCs we are using are not equipped to create a local AI image generator.  API options require payment
 
 ###
+
+###
+
+## 26.07.2023
+
+### Greg
+- Completed navigation updates and created pull request
+- Will investigate AI image generation
+- No Blockers
 
 ###
 
