@@ -8,6 +8,18 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 02.08.2023
+
+###
+
+### Aardhyn
+
+- Scheduled scrapes and paraphrase jobs in the containerized environment using cronjobs
+- resolve issues with configuration ( probably working on deploying these changes into next week )
+- 
+ 
+### 
+
 ## 28.07.2023
 
 ### Greg
@@ -17,7 +29,11 @@
 
 ###
 
-###
+### aardhyn
+
+- Peer programming and PR reviews
+- Client meeting, Sprint retro/review
+- 
 
 ## 26.07.2023
 
