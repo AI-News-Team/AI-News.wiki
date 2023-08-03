@@ -10,15 +10,20 @@
 
 ## What went well
 
-- 
+- All tasks completed in a timely manor
+- Client is happy with state of project
+- "Pretty chill sprint" - Artem 2023
 
 ## What didn't go so well
 
-- 
+- Standup notes were often missed (due to lack of reminders)
+- Certain resources were not available to do what we needed
+- Onboarding Georgette had a few challenges
 
 ## Improvements for next sprint
 
-- 
+- Make sure standup reminders are posted consistently
+- Make sure we are keeping up to date with the onboarding process
 
 <div align=center>
 
