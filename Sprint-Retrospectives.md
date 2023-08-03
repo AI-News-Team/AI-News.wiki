@@ -1,5 +1,27 @@
 <div align=center>
 
+## Sprint 08
+
+> Scrum Master: Greg Seal
+
+`17.07.2023` - `31.07.2023`
+
+</div>
+
+## What went well
+
+- 
+
+## What didn't go so well
+
+- 
+
+## Improvements for next sprint
+
+- 
+
+<div align=center>
+
 ## Sprint 06
 
 > Scrum Master: Artem Kechemaev
