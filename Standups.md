@@ -14,7 +14,7 @@
 
 ### Aardhyn
 
-- Fixed issues with environment and submitted code for review
+- Fixed issues with cron environment and submitted code for review
 - Mostly other classwork. But hopefully get a proxy for the API working in the client, then test a deployment. ( PROD variable to append a `/api` slug... I'll figure it out. )
 - 
  
