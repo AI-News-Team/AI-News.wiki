@@ -18,7 +18,7 @@
 - Mostly other classwork. But hopefully get a proxy for the API working in the client, then test a deployment. ( PROD variable to append a `/api` slug... I'll figure it out. )
 - 
  
-### 
+### aRtEm
 
 ## 02.08.2023
 
