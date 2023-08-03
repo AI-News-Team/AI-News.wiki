@@ -1,5 +1,37 @@
 <div align=center>
 
+## Sprint 09
+
+> Scrum Master: Aardhyn Lavender
+
+`31.07.2023` - `10.08.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Scrape and Paraphrase daily.
+- [ ] Store article embeddings in the database.
+- [ ] Research and refine paraphraser module.
+- [ ] Research image generation models.
+- [ ] Testing framework preparations.
+
+### Known Obstacles
+
+- Onboarding a new team member
+
+### Definition of Done
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
+
+### Sprint Review and Retrospective
+
+> Planned for 10.07.2023
+
+</div>
+
+<div align=center>
+
 ## Sprint 08
 
 > Scrum Master: Greg Seal
