@@ -4,7 +4,7 @@
 
 > Scrum Master: Greg Seal
 
-`17.07.2023` - `37.07.2023`
+`17.07.2023` - `31.07.2023`
 
 </div>
 
@@ -27,7 +27,7 @@
 
 ### Sprint Review and Retrospective
 
-> Planned for 37.07.2023
+> Planned for 31.07.2023
 
 
 
