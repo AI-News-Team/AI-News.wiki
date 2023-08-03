@@ -10,7 +10,7 @@
 
 ### Planed Tasks
 
-- [ ] Scrape and Paraphrase daily.
+- [x] Scrape and Paraphrase daily.
 - [ ] Store article embeddings in the database.
 - [ ] Research and refine paraphraser module.
 - [ ] Research image generation models.
