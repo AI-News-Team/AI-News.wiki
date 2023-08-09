@@ -8,6 +8,18 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 09.08.2023
+
+###
+
+###
+
+### Greg
+- David has suggested we use Llama for the rewriting so I am investigating this
+- Will continue to investigate llama and try to get a local demo working
+- The recourses required to run Llama are pretty big, so we can't run locally, may need to investigate a VM that is capable of dealing with it
+
+
 ## 04.08.2023
 
 ###
@@ -17,6 +29,11 @@
 - Fixed issues with cron environment and submitted code for review
 - Mostly other classwork. But hopefully get a proxy for the API working in the client, then test a deployment. ( PROD variable to append a `/api` slug... I'll figure it out. )
 - 
+
+### Greg
+- Tried to refine the new t5 rewriting module
+- Will continue to refine the new t5 rewriting module
+- T5 seems to have a lot of inconsistencies, trying to figure out a way to produce better results
  
 ### aRtEm
 
