@@ -12,7 +12,10 @@
 
 ###
 
-###
+### Artem
+- Working on semantic search enhancement. 
+- Test if it works fine, create a PR and start working on a new issue 
+- None
 
 ### Greg
 - David has suggested we use Llama for the rewriting so I am investigating this
@@ -21,8 +24,6 @@
 
 
 ## 04.08.2023
-
-###
 
 ### Aardhyn
 
@@ -35,7 +36,10 @@
 - Will continue to refine the new t5 rewriting module
 - T5 seems to have a lot of inconsistencies, trying to figure out a way to produce better results
  
-### aRtEm
+### Artem 
+- Fixing small errors related to scraping
+- Start working on semantic search issue
+- Slowly running out of things to do
 
 ## 02.08.2023
 
@@ -58,7 +62,7 @@
 
 ###
 
-### aardhyn
+### Aardhyn
 
 - Peer programming and PR reviews
 - Client meeting, Sprint retro/review
