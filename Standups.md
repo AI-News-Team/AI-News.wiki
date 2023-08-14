@@ -8,9 +8,20 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 11.08.2023
+
+### Aardhyn
+
+- Push changes to the server.
+- more environment variables for configuring the proxy, and API origin and protocol.
+- Containers exit after their entry-point process returns 0... gotta be a workaround I'm sure!
+
 ## 09.08.2023
 
-###
+### Aardhyn
+- Deployment refinements and tests
+- other classwork
+- 
 
 ### Artem
 - Working on semantic search enhancement. 
