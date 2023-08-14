@@ -8,15 +8,15 @@
 
 </div>
 
-## What went well
+### What went well
 
 - Made good progress. Most tasks completed.
 
-## What didn't go so well
+### What didn't go so well
 
 - The current format of standups are practically useless.
 
-## Improvements for next sprint
+### Improvements for next sprint
 
 - Come up with a better standup method. Teams messages, etc.
 
