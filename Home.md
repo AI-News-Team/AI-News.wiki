@@ -12,10 +12,10 @@
 
 - [x] Scrape and Paraphrase daily.
 - [x] Category issues
-- [ ] Store article embeddings in the database.
-- [ ] Research and refine paraphraser module.
-- [ ] Research image generation models.
-- [ ] Testing framework preparations.
+- [x] Store article embeddings in the database.
+- [x] Research and refine paraphraser module.
+- [x] Research image generation models.
+- [x] Testing framework preparations.
 
 ### Known Obstacles
 
@@ -27,7 +27,7 @@
 
 ### Sprint Review and Retrospective
 
-> Planned for 10.07.2023
+> Planned for 14.07.2023
 
 </div>
 
