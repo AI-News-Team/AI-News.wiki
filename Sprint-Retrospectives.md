@@ -14,7 +14,7 @@
 
 ## What didn't go so well
 
-- The current format of standups are practical useless.
+- The current format of standups are practically useless.
 
 ## Improvements for next sprint
 
