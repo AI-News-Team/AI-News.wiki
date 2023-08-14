@@ -2,6 +2,28 @@
 
 ## Sprint 08
 
+> Scrum Master: Aardhyn Lavender
+
+`31.08.2023` - `14.08.2023`
+
+</div>
+
+## What went well
+
+- Made good progress. Most tasks completed.
+
+## What didn't go so well
+
+- The current format of standups are practical useless.
+
+## Improvements for next sprint
+
+- Come up with a better standup method. Teams messages, etc.
+
+<div align=center>
+
+## Sprint 08
+
 > Scrum Master: Greg Seal
 
 `17.07.2023` - `31.07.2023`
