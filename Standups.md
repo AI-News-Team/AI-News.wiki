@@ -8,6 +8,14 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 16.08.2023
+
+### Greg
+
+- Have communicated with Rob regarding VM requirements for Llama, we won't have access to something to run the largest model, but should be able to run the midrange model.
+- Will adjust the rewriter to handle paragraphs inputs as well as sentences
+- No issues
+
 ## 11.08.2023
 
 ### Aardhyn
@@ -15,6 +23,12 @@
 - Push changes to the server.
 - more environment variables for configuring the proxy, and API origin and protocol.
 - Containers exit after their entry-point process returns 0... gotta be a workaround I'm sure!
+
+### Greg
+
+- Rewrite article titles
+- Continue to research using Llama, looking at actual hardware requirements.
+- VMs require alot of GPU power to run Llama, which is costly
 
 ## 09.08.2023
 
