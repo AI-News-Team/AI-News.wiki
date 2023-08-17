@@ -2,6 +2,43 @@
 
 ## Sprint 09
 
+> Scrum Master: Artem Kechemaev
+
+`17.08.2023` - `31.08.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Scraper having problems scraping sentences with clickable links
+- [ ] Secure routes for `API`
+- [ ] Client calls article.list/ ( 404 ) (issue #38)
+- [ ] Imrpove backups
+- [ ] Fix /article.summary route
+- [ ] Fix scheduling on deployment 
+- [ ] Fix text structure in re-writer module
+- [ ] Research ***Github Actions*** 
+- [ ] Start doing ***Github Actions*** 
+- [ ] Complete the rest of the tests
+
+### Known Obstacles
+
+- Getting VM for paraphraser
+
+### Definition of Done
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
+
+### Sprint Review and Retrospective
+
+> Planned for 04.09.2023
+
+</div>
+
+<div align=center>
+
+## Sprint 09
+
 > Scrum Master: Aardhyn Lavender
 
 `31.07.2023` - `10.08.2023`
