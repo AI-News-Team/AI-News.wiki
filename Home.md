@@ -12,10 +12,11 @@
 
 - [ ] Scraper having problems scraping sentences with clickable links
 - [ ] Secure routes for `API`
-- [ ] Client calls article.list/ ( 404 ) (issue #38)
-- [ ] Imrpove backups
-- [ ] Fix /article.summary route
-- [ ] Fix scheduling on deployment 
+- [ ] Client calls `article.list/` (404)
+- [ ] Improve backup flow
+- [ ] Fix `/article.summary` route
+- [ ] ~~Fix scheduling on deployment~~
+- [ ] Research cross embedding
 - [ ] Fix text structure in re-writer module
 - [ ] Research ***Github Actions*** 
 - [ ] Start doing ***Github Actions*** 
