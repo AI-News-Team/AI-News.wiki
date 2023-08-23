@@ -13,7 +13,7 @@
 - [ ] Scraper having problems scraping sentences with clickable links
 - [ ] Secure routes for `API`
 - [ ] Client calls `article.list/` (404)
-- [ ] Improve backup flow
+- [x] Improve backup flow
 - [ ] Fix `/article.summary` route
 - [ ] ~~Fix scheduling on deployment~~
 - [ ] Research cross embedding
