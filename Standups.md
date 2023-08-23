@@ -10,16 +10,18 @@
 
 ## 23.08.2023
 
-- work on containerized backups
-- finish containerized backups; PR reviews; peer programming!
+### Aardhyn
+
+- Work on containerized backups.
+- Finish containerized backups; PR reviews; peer programming!
 - すべて順調です!
 
 ## 18.08.2023
 
 ### Aardhyn
 
-- other classwork
-- probably, other classwork
+- Other classwork.
+- Probably, other classwork.
 - I suspect... other classwork.
 
 ## 16.08.2023
