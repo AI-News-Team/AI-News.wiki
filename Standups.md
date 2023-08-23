@@ -8,6 +8,20 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 23.08.2023
+
+- work on containerized backups
+- finish containerized backups; PR reviews; peer programming!
+- すべて順調です!
+
+## 18.08.2023
+
+### Aardhyn
+
+- other classwork
+- probably, other classwork
+- I suspect... other classwork.
+
 ## 16.08.2023
 
 ### Greg
