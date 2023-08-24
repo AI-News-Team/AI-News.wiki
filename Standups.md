@@ -16,6 +16,12 @@
 - Finish containerized backups; PR reviews; peer programming!
 - すべて順調です!
 
+### Greg
+
+- Adjusting scraper to deal with links within sentences
+- Continue to adjust scraper.  WE also have access to the VM so will experiment with Llama
+- Issues:  experiment with Llama
+
 ## 18.08.2023
 
 ### Aardhyn
@@ -23,6 +29,12 @@
 - Other classwork.
 - Probably, other classwork.
 - I suspect... other classwork.
+
+### Greg
+
+- Adjusted the rewriter to handle paragraphs inputs as well as sentences (merged to main by accident, but it seems to be ok)
+- Adjusting scraper to deal with links within sentences
+- No issues
 
 ## 16.08.2023
 
