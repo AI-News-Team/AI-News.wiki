@@ -16,8 +16,8 @@
 - [x] Improve backup flow
 - [ ] Fix `/article.summary` route
 - [ ] ~~Fix scheduling on deployment~~
-- [ ] Research cross embedding
-- [ ] Fix text structure in re-writer module
+- [x] Research cross embedding
+- [x] Fix text structure in re-writer module
 - [ ] Research ***Github Actions*** 
 - [ ] Start doing ***Github Actions*** 
 - [ ] Complete the rest of the tests
