@@ -10,7 +10,7 @@
 
 ### Planed Tasks
 
-- [ ] Scraper having problems scraping sentences with clickable links
+- [x] Scraper having problems scraping sentences with clickable links
 - [ ] Secure routes for `API`
 - [ ] Client calls `article.list/` (404)
 - [x] Improve backup flow
