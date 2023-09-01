@@ -8,13 +8,41 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 01.08.2023
+
+### Aardhyn
+
+- Merged Backup and Cross-embeddings branch
+- Other classwork
+- 
+
+## 30.08.2023
+
+### Aardhyn
+
+- Cross embeddings are working.
+- Backups can almost be merged now
+- final reviews for backup PR
+
+## 25.08.2023
+
+- Other classwork
+- Cross embedding research
+- 
+
+### Aardhyn
+
+- Work on containerized backups.
+- Finish containerized backups; PR reviews; peer programming!
+- 
+
 ## 23.08.2023
 
 ### Aardhyn
 
 - Work on containerized backups.
 - Finish containerized backups; PR reviews; peer programming!
-- すべて順調です!
+- 
 
 ### Greg
 
