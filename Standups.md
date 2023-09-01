@@ -26,14 +26,10 @@
 
 ## 25.08.2023
 
-- Other classwork
-- Cross embedding research
-- 
-
 ### Aardhyn
 
-- Work on containerized backups.
-- Finish containerized backups; PR reviews; peer programming!
+- Other classwork
+- Cross embedding research
 - 
 
 ## 23.08.2023
