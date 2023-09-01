@@ -11,14 +11,16 @@
 ### What went well
 
 - Made good progress. Most tasks completed.
+- We're happy with the process we've made.
+- Nothing broke!
 
 ### What didn't go so well
 
-- The current format of standups are practically useless.
+- The current format of standups aren't very useful
 
 ### Improvements for next sprint
 
-- Come up with a better standup method. Teams messages, etc.
+- Come up with a better standup method. Teams messages, in-person standups, etc.
 
 <div align=center>
 
