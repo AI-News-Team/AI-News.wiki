@@ -24,6 +24,12 @@
 - Backups can almost be merged now
 - final reviews for backup PR
 
+### Artem
+
+- Other class work 
+- Keep working on securing API
+- nope
+
 ## 25.08.2023
 
 ### Aardhyn
@@ -32,6 +38,12 @@
 - Cross embedding research
 - 
 
+### Artem
+
+- Working on securing API
+- other assignment work
+- no
+
 ## 23.08.2023
 
 ### Aardhyn
@@ -39,6 +51,12 @@
 - Work on containerized backups.
 - Finish containerized backups; PR reviews; peer programming!
 - 
+
+### Artem
+
+- Working on securing API
+- other assignment work
+- no
 
 ### Greg
 
