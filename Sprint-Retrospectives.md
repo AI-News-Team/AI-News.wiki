@@ -1,5 +1,29 @@
 <div align=center>
 
+## Sprint 10
+
+> Scrum Master: Artem Kechemaev
+
+`17.08.2023` - `31.08.2023`
+
+</div>
+
+### What went well
+
+- Finished main objectives
+- No merged conflicts
+
+### What didn't go so well
+
+- Some tasks required more research and time
+
+### Improvements for next sprint
+
+- Split big tasks into small ones
+- Spend more time evaluating the issues
+
+<div align=center>
+
 ## Sprint 09
 
 > Scrum Master: Aardhyn Lavender
