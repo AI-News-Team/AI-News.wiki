@@ -16,6 +16,12 @@
 - Other classwork
 - 
 
+### Greg
+
+- Experimenting with LLama setup, add function to count page visits for ranking most popular stories
+- Continued adjusting scraper.  Research LLama
+- Issues:  VM setup is a nightmare
+
 ## 30.08.2023
 
 ### Aardhyn
@@ -30,6 +36,12 @@
 - Keep working on securing API
 - nope
 
+### Greg
+
+- Experimenting with LLama setup, continue refining scraper
+- Continue to adjust scraper.  Research LLama
+- Issues:  VM setup is a nightmare
+
 ## 25.08.2023
 
 ### Aardhyn
@@ -43,6 +55,12 @@
 - Working on securing API
 - other assignment work
 - no
+
+### Greg
+
+- Experimenting with LLama setup, continue refining scraper
+- Continue to adjust scraper.  Research LLama
+- Issues:  VM setup is a nightmare
 
 ## 23.08.2023
 
