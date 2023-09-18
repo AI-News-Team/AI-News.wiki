@@ -12,8 +12,8 @@
 
 ### Greg
 
-- 
-- 
+- Still working on LLama, have successfully generated images on the new server, quality and speed is good enough for the front end
+- Continue to experiment with LLama, try to set up repo and populate database on the new server
 - 
 
 ## 13.09.2023
