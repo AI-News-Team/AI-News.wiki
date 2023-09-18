@@ -20,25 +20,17 @@
 
 ### Greg
 
-- 
-- 
-- 
-
-## 08.09.2023
-
-### Greg
-
-- 
-- 
-- 
+- Llama has been installed and returns answers to queries, completed ranking stories function
+- Continue working on Llama, experiment with image generation
+- Llama gives errors when the required output is longform
 
 ## 06.09.2023
 
 ### Greg
 
-- 
-- 
-- 
+- Still working on LLama, add function to count page visits for ranking most popular stories
+- Continue working on LLama, add function to count page visits for ranking most popular stories
+- Llama is not playing ball
 
 ## 01.08.2023
 
