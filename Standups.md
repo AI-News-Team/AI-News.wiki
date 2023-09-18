@@ -8,6 +8,38 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 15.09.2023
+
+### Greg
+
+- 
+- 
+- 
+
+## 13.09.2023
+
+### Greg
+
+- 
+- 
+- 
+
+## 08.09.2023
+
+### Greg
+
+- 
+- 
+- 
+
+## 06.09.2023
+
+### Greg
+
+- 
+- 
+- 
+
 ## 01.08.2023
 
 ### Aardhyn
