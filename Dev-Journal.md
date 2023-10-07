@@ -9,6 +9,47 @@ NOTE:
 ---
 
 ``` shell
+DATE: 08.10.23
+NAME: Artem
+NOTE: My shell script almost made me cry, honestly. Could not understand why it would not save token 
+for reWriter module even though I used the same command but with a different variable. Took me a while to figure out
+```
+---
+
+``` shell
+DATE: 06.10.23
+NAME: Artem
+NOTE: My genToken.ts file doesn't work with a shell script. Can't figure out how to fix these errors.
+Spend a few hours trying to fix, but no success at all. Converting genToken.ts to .js file helped,
+and I can finally generate tokens now.
+```
+---
+
+``` shell
+DATE: 03.10.23
+NAME: Artem
+NOTE: Asked Greg for help. Console errors output were useless. It was a syntax error in db.sql file.
+Would never figure out.
+```
+---
+
+``` shell
+DATE: 28.09.23
+NAME: Artem
+NOTE: Tried to figure out why my api is not working after changes. I do not understand why it doesn't work.
+Going to ask for help if I can't figure out
+```
+---
+
+``` shell
+DATE: 20.09.23
+NAME: Artem
+NOTE: Getting familiar with api module. Trying to figure out how everything works before I can start working. 
+Also doing a research on how to implement tokens in our case. Seems quite tricky
+```
+---
+
+``` shell
 DATE: 08.06.23
 NAME: Artem
 NOTE: Fixed the bugs related to BBC & CNN spiders where they were not getting some of the text. Glad it's working properly now.
