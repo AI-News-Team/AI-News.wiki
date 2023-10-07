@@ -12,7 +12,8 @@ NOTE:
 DATE: 08.10.23
 NAME: Artem
 NOTE: My shell script almost made me cry, honestly. Could not understand why it would not save token 
-for reWriter module even though I used the same command but with a different variable. Took me a while to figure out
+for reWriter module even though I used the same command but with a different variable. 
+Took me a while to figure out
 ```
 ---
 
