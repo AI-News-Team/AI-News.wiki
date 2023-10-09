@@ -9,6 +9,14 @@ NOTE:
 ---
 
 ``` shell
+DATE: 10.10.23
+NAME: Artem
+NOTE: Resolved all the issues related to inserting Tokens in db. Thanks to Aardhyn for helping with
+fixing middleware for routes and debugging other stuff. 
+```
+---
+
+``` shell
 DATE: 08.10.23
 NAME: Artem
 NOTE: My shell script almost made me cry, honestly. Could not understand why it would not save token 
