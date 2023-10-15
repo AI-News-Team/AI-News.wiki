@@ -90,6 +90,14 @@ You can log on to the server at any time and join the screen to see all the logs
 
 use `docker ps` to see what services are running and their statistics.
 
+### Docker
+
+use `docker ps` to see what services are running and their statistics.
+
+You might also want to run `df -h` every now and again to make sure you're not running out of space. Docker eats a lot of space over time, use `docker system df` to see how much space it's using.
+
+Run `docker system prune` every now and again to clear old build caches, dangling images/networks, and stopped containers. This will make images take super long to build again, unfortunately—but necessary from time to time.
+
 ## Backups
 
 We don't have automatic backups for the database currently, but you can run backups manually, useful to kickstart the deployments collection of rewritten articles after the service has been rebooted.
