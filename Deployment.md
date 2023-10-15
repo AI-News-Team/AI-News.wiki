@@ -44,7 +44,7 @@ Here, we use `ai-daily-news.op-bit.nz` instead of `localhost` or `api`.
 
 We don't need to provide the port because the default will be `443` (`https`)
 
-We also must set `VITE_API_PROXY=true`. This instructs the frontend to prepend it's api requests with `/api` so the proxy can forward them to the api (see [Proxies](proxies))
+We also must set `VITE_API_PROXY=true`. This instructs the frontend to prepend it's api requests with `/api` so the proxy can forward them to the api (see [Proxies](#proxies))
 
 All the other variables are set as described in the [README](https://github.com/AI-News-Team/AI-News#containerized-development)
 
@@ -66,7 +66,7 @@ The `Apache2` daemon should start automatically with the system.
 
 run `~/clone.sh` to download the repository.
 
-Configured the `virtual.env` as described in the [README](https://github.com/AI-News-Team/AI-News#containerized-development) and followed the necessary adjustments described in [Environment](Environment).
+Configured the `virtual.env` as described in the [README](https://github.com/AI-News-Team/AI-News#containerized-development) and followed the necessary adjustments described in [Environment](#Environment).
 
 > #### Advice
 > 
