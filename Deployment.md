@@ -84,6 +84,12 @@ make
 
 The first time you run this will take some time to build and start everything. The first scrape of news outlets takes some time too, and paraphrasing 300+ articles can take days. Be patient 🙂.
 
+you can stop and start an individual container with somthing like
+
+```shell
+docker-compose --env-file virtual.env [up|down|restart] --no-deps [database|scraper|api|client]
+```
+
 ## Maintaining
 
 You can log on to the server at any time and join the screen to see all the logs from all the modules.
