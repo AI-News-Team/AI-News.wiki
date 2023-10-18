@@ -94,8 +94,6 @@ docker-compose --env-file virtual.env [up|down|restart] --no-deps [database|scra
 
 You can log on to the server at any time and join the screen to see all the logs from all the modules.
 
-use `docker ps` to see what services are running and their statistics.
-
 ### Docker
 
 use `docker ps` to see what services are running and their statistics.
