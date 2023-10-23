@@ -8,13 +8,54 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+
+## 20.10.2023
+
+### Greg
+
+- Setting up generated images / backup data on deployed server
+- Will work out at beginning of next sprint
+- No blockers
+
+## 18.10.2023
+
+### Greg
+
+- Image generation module
+- Adjustments to front end to display images accordingly
+- No blockers (have given up on llama)
+
+## 13.10.2023
+
+### Greg
+
+- Tried different approaches with article writing, like breaking the articles up into chunks, but still running into memory issues
+- Image generation seems to be going well, will set up a module to do in bulk
+- Hardware issues running llama
+
+## 11.10.2023
+
+### Greg
+
+- Continuing with llama experimentation and image generation
+- LLama cannot seem to generate long form content due to memory constraints, need to figure out a work around
+- Hardware issues running llama
+
+## 22.09.2023
+
+### Greg
+
+- Experimenting with generating long form content with llama
+- Play around with image generation, try to refine the process
+- Hardware issues running llama
+
 ## 15.09.2023
 
 ### Greg
 
 - Still working on LLama, have successfully generated images on the new server, quality and speed is good enough for the front end
 - Continue to experiment with LLama, try to set up repo and populate database on the new server
-- 
+- Nlo blockers
 
 ### Artem
 
