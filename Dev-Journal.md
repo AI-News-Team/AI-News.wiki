@@ -7,6 +7,35 @@ NAME:
 NOTE:
 ```
 ---
+``` shell
+DATE: 23.10.23
+NAME: Artem
+NOTE: Finally finished doing this issue. That was a bit tedious to write documentation and usage example for everything. On the other hand side, it's deployed and documentation looks neat!
+```
+---
+``` shell
+DATE: 23.10.23
+NAME: Artem
+NOTE: Working on deploying /shared folder as npm package. Never done this, but found some good resources that helped me to understand how that works:
+1) https://youtu.be/J4b_T-qH3BY?si=4fhv2QB78NOkDbq6
+2) https://zellwk.com/blog/publish-to-npm/
+3) https://www.section.io/engineering-education/npm-packages/
+```
+---
+
+``` shell
+DATE: 21.10.23
+NAME: Artem
+NOTE: Had to fix some issues after requested changes from PR. Took me some time to figure out what's going on wrong
+```
+---
+
+``` shell
+DATE: 15.10.23
+NAME: Artem
+NOTE: Working on my documentation for Test Plan using IEEE 829
+```
+---
 
 ``` shell
 DATE: 10.10.23
