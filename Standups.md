@@ -16,7 +16,19 @@
 - Continue to experiment with LLama, try to set up repo and populate database on the new server
 - 
 
+### Artem
+
+- Working on documentation for test planning 
+- Start making tests for different modules
+- None
+
 ## 13.09.2023
+
+### Artem
+
+- Was finish assignment for other classes 
+- Prepare documentation for test planning
+- None
 
 ### Greg
 
@@ -25,6 +37,12 @@
 - Llama gives errors when the required output is longform
 
 ## 06.09.2023
+
+### Artem
+
+- Working on security patches 
+- Other assignment work
+- Issues with running .ts code in bash script
 
 ### Greg
 
@@ -58,7 +76,7 @@
 
 - Other class work 
 - Keep working on securing API
-- nope
+- Thinking about the best approach to implement this for my case
 
 ### Greg
 
@@ -77,8 +95,8 @@
 ### Artem
 
 - Working on securing API
-- other assignment work
-- no
+- Other assignments work
+- Getting familiar with a part of the project I haven't worked with
 
 ### Greg
 
@@ -98,7 +116,7 @@
 
 - Working on securing API
 - other assignment work
-- no
+- Not yet
 
 ### Greg
 
@@ -129,6 +147,11 @@
 - No issues
 
 ## 11.08.2023
+
+### Artem
+- Created PR for latest issue
+- Looking at other things to work on
+- None
 
 ### Aardhyn
 
