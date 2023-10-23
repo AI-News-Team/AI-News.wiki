@@ -10,10 +10,11 @@
 ### Planed Tasks
 
 - [ ] Secure routes for `API`
-- [ ] Add image generation module
-- [ ] Continue trying to implement LLama as the article rewriter
+- [x] Add image generation module
+- [x] Continue trying to implement LLama as the article rewriter
+- [x] Add article ranking record
 - [ ] Client calls `article.list/` (404)
-- [ ] Fix `/article.summary` route
+- [x] Fix `/article.summary` route
 - [ ] ~~Fix scheduling on deployment~~
 - [ ] Research ***Github Actions*** 
 - [ ] Start doing ***Github Actions*** 
