@@ -1,5 +1,41 @@
 <div align=center>
 
+## Sprint 11
+
+> Scrum Master: Greg Seal
+`09.10.2023` - `22.10.2023`
+
+</div>
+
+### Planed Tasks
+
+- [ ] Secure routes for `API`
+- [ ] Add image generation module
+- [ ] Continue trying to implement LLama as the article rewriter
+- [ ] Client calls `article.list/` (404)
+- [ ] Fix `/article.summary` route
+- [ ] ~~Fix scheduling on deployment~~
+- [ ] Research ***Github Actions*** 
+- [ ] Start doing ***Github Actions*** 
+- [ ] Complete the rest of the tests
+
+### Known Obstacles
+
+- Excessive requirements to run llama for bulk rewriting of text
+- Image generation requires a lot of powerful hardware, could be a factor in its implementation
+
+### Definition of Done
+- Make sure every part of the app works consistently
+- Polish up everything what you have been working on
+
+### Sprint Review and Retrospective
+
+> Planned for 23.10.2023
+
+</div>
+
+<div align=center>
+
 ## Sprint 10
 
 > Scrum Master: Artem Kechemaev
