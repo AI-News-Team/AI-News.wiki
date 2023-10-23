@@ -90,6 +90,31 @@ you can stop and start an individual container with somthing like
 docker-compose --env-file virtual.env [up|down|restart] --no-deps [database|scraper|api|client]
 ```
 
+### Known Issues
+
+#### Search won't start
+
+After a clone. You might get an error like
+
+```plaintext
+Starting search ... error
+
+ERROR: for search  Cannot start service search: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: exec: "./init.sh": permission denied: unknown
+```
+
+It's the only bash script run during the deployment process with Docker, and cloning files does not include the execute permission. As shown by `ls`
+
+```bash
+$ ~/application/search/init.sh -l
+-rw-rw-r-- 1 ainews ainews 272 Oct 23 05:24 /home/ainews/application/search/init.sh # notice there is no `x` permission
+```
+
+This is easily fixed with
+
+```bash
+chmod u+x ~/application/search/init.sh
+```
+
 ## Maintaining
 
 You can log on to the server at any time and join the screen to see all the logs from all the modules.
