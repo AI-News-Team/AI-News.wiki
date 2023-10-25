@@ -72,7 +72,7 @@ Configured the `virtual.env` as described in the [README](https://github.com/AI-
 > 
 > Rather than open multiple SSH sessions, I run our deployment in its own [Screen](https://linuxize.com/post/how-to-use-linux-screen/) so you can still do things while the deployment is live and easily reattach to the session running the services.
 > - Get active screens with `screen -ls`
-> - Join the running screen session with `screen -r ainews`—where `ainews` is the user defined name of the screen
+> - Join the running screen session with `screen -r ainews` — where `ainews` is the user defined name of the screen
 > - Or, start a new screen session with `screen -S ainews`
 > - Exit a screen session with the keyboard shortcut `ctrl+a+d`. Using `exit` or `ctrl+c` will terminate the attached screen and its processes...
 
