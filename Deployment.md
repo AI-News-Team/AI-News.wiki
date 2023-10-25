@@ -58,13 +58,13 @@ If you've restarted the system, you may need to start the docker daemon again.
 sudo systemctl start docker
 ```
 
-or, run `~/.docker-start.sh`.
+Or, run `~/.docker-start.sh`.
 
 The `Apache2` daemon should start automatically with the system.
 
 ### Deploying
 
-run `~/clone.sh` to download the repository.
+Run `~/clone.sh` to download the repository.
 
 Configured the `virtual.env` as described in the [README](https://github.com/AI-News-Team/AI-News#containerized-development) and followed the necessary adjustments described in [Environment](#Environment).
 
@@ -82,9 +82,9 @@ Start the deployment with
 make
 ```
 
-The first time you run this will take some time to build and start everything. The first scrape of news outlets takes some time too, and paraphrasing 300+ articles can take days. Be patient 🙂.
+The first time you run this will take some time to build and start everything. The first scrape of news outlets takes some time too, and paraphrasing *300+* articles can take days. Be patient 🙂.
 
-you can stop and start an individual container with somthing like
+You can stop and start an individual container with somthing like
 
 ```shell
 docker-compose --env-file virtual.env [up|down|restart] --no-deps [database|scraper|api|client]
@@ -121,7 +121,7 @@ You can log on to the server at any time and join the screen to see all the logs
 
 ### Docker
 
-use `docker ps` to see what services are running and their statistics.
+Use `docker ps` to see what containers are running and their statistics.
 
 You might also want to run `df -h` every now and again to make sure you're not running out of space. Docker eats a lot of space over time, use `docker system df` to see how much space it's using.
 
