@@ -8,6 +8,13 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 25.10.2023
+
+### Artem
+
+- Finished deploying npm package and 
+- Start researching tools for testing paraphraser and scrapy modules
+- None
 
 ## 20.10.2023
 
@@ -17,6 +24,12 @@
 - Will work out at beginning of next sprint
 - No blockers
 
+### Artem
+
+- Had to come back to my old issue and fix some bugs
+- Start researching how to deploy npm package
+- None
+
 ## 18.10.2023
 
 ### Greg
@@ -24,6 +37,12 @@
 - Image generation module
 - Adjustments to front end to display images accordingly
 - No blockers (have given up on llama)
+
+### Artem
+
+- Other project work
+- Look at other issues that should be done before presentation 
+- Other project work
 
 ## 13.10.2023
 
@@ -41,13 +60,25 @@
 - LLama cannot seem to generate long form content due to memory constraints, need to figure out a work around
 - Hardware issues running llama
 
+### Artem
+
+- Working on documentation for test planning 
+- Finish documentation for test planning 
+- None
+
 ## 22.09.2023
 
 ### Greg
 
 - Experimenting with generating long form content with llama
 - Play around with image generation, try to refine the process
-- Hardware issues running llama
+- Hardware issues running llama\
+
+### Artem
+
+- Other assignment work
+- Carry on working on recent issue
+- Security assignment
 
 ## 15.09.2023
 
@@ -56,12 +87,6 @@
 - Still working on LLama, have successfully generated images on the new server, quality and speed is good enough for the front end
 - Continue to experiment with LLama, try to set up repo and populate database on the new server
 - Nlo blockers
-
-### Artem
-
-- Working on documentation for test planning 
-- Start making tests for different modules
-- None
 
 ## 13.09.2023
 
