@@ -12,9 +12,9 @@
 
 ### Artem
 
-- Finished deploying npm package and 
+- Finished deploying npm package and documentation for library
 - Start researching tools for testing paraphraser and scrapy modules
-- None
+- Transpiling .ts files. Can't figure out the way to fix it
 
 ## 20.10.2023
 
