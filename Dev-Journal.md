@@ -8,9 +8,19 @@ NOTE:
 ```
 ---
 ``` shell
+DATE: 26.10.23
+NAME: Artem
+NOTE: Fixed all bugs related to exports in my latest PR. Thanks to Aardhyn for helping me to troubleshoot stuff. I am new to ts and it's hard for me to take everything new at once. Had to do my research as well to fix stuff, and it worked! Glad it's working properly now. Here there are:
+1) https://stackoverflow.com/questions/60029058/project-must-list-all-files-or-use-an-include-pattern
+2) https://github.com/microsoft/TypeScript/issues/33399
+3) https://pauloe-me.medium.com/typescript-npm-package-publishing-a-beginners-guide-40b95908e69c
+```
+
+---
+``` shell
 DATE: 23.10.23
 NAME: Artem
-NOTE: Finally finished doing this issue. That was a bit tedious to write documentation and usage example for everything. On the other hand side, it's deployed and documentation looks neat!
+NOTE: Finally finished doing this issue. That was a bit tedious to write documentation and usage example for everything. On the other hand side, it's deployed and documentation looks neat! 
 ```
 ---
 ``` shell
