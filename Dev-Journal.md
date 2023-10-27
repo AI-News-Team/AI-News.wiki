@@ -11,6 +11,7 @@ NOTE:
 DATE: 27.10.23
 NAME: Artem
 NOTE: Fully completed issues related to `ad-daily` library. It's up and runs smooth! Merged both of my PR and approved Greg's one.
+``` 
 ---
 ``` shell
 DATE: 26.10.23
