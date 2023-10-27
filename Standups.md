@@ -13,7 +13,7 @@
 ### Artem
 
 - Merged 2 of my PRs and approved Greg's one. Resolved conflicts in both of them. Updated `JSdocs` for `ai-daily` library
-- Start researching tools for testing paraphraser and scrapy modules
+- Start researching tools for testing `re-Writer` and `scrapy` modules
 - None <sub><sup>finally</sup></sup>
 
 ## 25.10.2023
@@ -21,7 +21,7 @@
 ### Artem
 
 - Finished deploying npm package and documentation for library
-- Start researching tools for testing paraphraser and scrapy modules
+- Start researching tools for testing `re-Writer` and `scrapy` modules
 - Transpiling .ts files. Can't figure out the way to fix it
 
 ## 20.10.2023
