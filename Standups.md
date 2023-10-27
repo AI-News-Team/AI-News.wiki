@@ -12,7 +12,7 @@
 
 ### Artem
 
-- Merged 2 of my PRs and approved Greg's one. Resolved conflicts in both of them. Updated JSdocs for `ai-daily` library
+- Merged 2 of my PRs and approved Greg's one. Resolved conflicts in both of them. Updated `JSdocs` for `ai-daily` library
 - Start researching tools for testing paraphraser and scrapy modules
 - None <sub><sup>finally</sup></sup>
 
