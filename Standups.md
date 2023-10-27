@@ -8,6 +8,14 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 27.10.2023
+
+### Artem
+
+- Merged 2 of my PRs and approved Greg's one. Resolved conflicts in both of them. Updated JSdocs for `ai-daily` library
+- Start researching tools for testing paraphraser and scrapy modules
+- None <sub><sup>finally</sup></sup>
+
 ## 25.10.2023
 
 ### Artem
