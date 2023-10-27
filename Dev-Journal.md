@@ -8,6 +8,11 @@ NOTE:
 ```
 ---
 ``` shell
+DATE: 27.10.23
+NAME: Artem
+NOTE: Fully completed issues related to `ad-daily` library. It's up and runs smooth! Merged both of my PR and approved Greg's one.
+---
+``` shell
 DATE: 26.10.23
 NAME: Artem
 NOTE: Fixed all bugs related to exports in my latest PR. Thanks to Aardhyn for helping me to troubleshoot stuff. I am new to ts and it's hard for me to take everything new at once. Had to do my research as well to fix stuff, and it worked! Glad it's working properly now. Here there are:
