@@ -8,6 +8,18 @@ NOTE:
 ```
 ---
 ``` shell
+DATE: 31.10.23
+NAME: Artem
+NOTE: Tests planning for DAILY is completed and available with brief description on WIKI page now!
+``` 
+---
+``` shell
+DATE: 30.10.23
+NAME: Artem
+NOTE: Helped Greg to fix some of the merge conflicts
+``` 
+---
+``` shell
 DATE: 27.10.23
 NAME: Artem
 NOTE: Fully completed issues related to `ad-daily` library. It's up and runs smooth! Merged both of my PR and approved Greg's one.
