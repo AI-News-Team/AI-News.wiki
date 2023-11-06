@@ -16,6 +16,12 @@
 - Start researching tools for testing `re-Writer` and `scrapy` modules
 - None <sub><sup>finally</sup></sup>
 
+### Greg
+
+- Completed most clicked articles feature
+- Create footer at the bottom of each article page that displays related articles.
+- No blockers
+
 ## 25.10.2023
 
 ### Artem
@@ -23,6 +29,12 @@
 - Finished deploying npm package and documentation for library
 - Start researching tools for testing `re-Writer` and `scrapy` modules
 - Transpiling .ts files. Can't figure out the way to fix it
+
+### Greg
+
+- Creating function that records article clicks in the database, displays most clicked articles on front page
+- See above
+- No blockers
 
 ## 20.10.2023
 
