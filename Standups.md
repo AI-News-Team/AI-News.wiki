@@ -8,6 +8,21 @@
 > - _What will you be working on next?_
 > - _What are your obstacles?_
 
+## 08.11.2023
+
+### Artem
+
+- Worked on the presentation
+- Finish previous issue
+- None
+
+## 03.11.2023
+
+### Artem
+
+- Working on scrapy tests
+- Finish current issue
+- None
 ## 27.10.2023
 
 ### Artem
