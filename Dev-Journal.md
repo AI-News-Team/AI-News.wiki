@@ -10,10 +10,11 @@ NOTE:
 ``` shell
 DATE: 09.11.23
 NAME: Artem
-NOTE: Finished doing tests for Scrapy! Couldn't figure out why scrapy-tests module didn't want to work in my project. 
-I decided to choose python unittest since it does the job and runs well. 
-Also it's convenient for other team members too because everyone in my team has python installed on their machines 
-and python unittest already comes with Python. So, there are no additional stuff to download.
+NOTE: Finished doing tests for Scrapy! Couldn't figure out why scrapy-tests module didn't want 
+to work in my project. I decided to choose python unittest since it does the job and runs well. 
+Also it's convenient for other team members too because everyone in my team has python installed 
+on their machines and python unittest already comes with Python. So, they don't have to download
+any additional modules to run tests. 
 ``` 
 ---
 ``` shell
