@@ -16,6 +16,12 @@
 - Finish previous issue
 - None
 
+### Aardhyn
+
+- Presentation
+- other classwork
+- 
+
 ## 03.11.2023
 
 ### Artem
@@ -23,6 +29,13 @@
 - Working on scrapy tests
 - Finish current issue
 - None
+
+### Aardhyn
+
+- Other classwork
+- swap out presentation images
+-
+
 ## 27.10.2023
 
 ### Artem
@@ -36,6 +49,12 @@
 - Completed most clicked articles feature
 - Create footer at the bottom of each article page that displays related articles.
 - No blockers
+
+### Aardhyn
+
+- PR Reviews
+- Peer programming and PR reviews
+-
 
 ## 25.10.2023
 
